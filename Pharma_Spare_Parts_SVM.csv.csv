@@ -1,0 +1,239 @@
+﻿Part_Name,Demand_Frequency,Lead_Time,Cost,Downtime_Impact,Availability,ADI,CV²,Classification,Criticality
+Motor,52,28,1628.48,Low,Low,3.33,0.51,Lumpy,Low
+Bearing,93,28,619.22,High,Medium,3.1,0.81,Lumpy,High
+Circuit Board,15,28,1787.93,High,High,2.41,1.14,Lumpy,High
+D2 Lamp (P/A: 228-63621),72,13,4535.07,Low,Medium,2.9,1.48,Lumpy,High
+PM Kit (P/N: 221-82657-41),61,9,1367.94,Low,Medium,2.53,1.53,Lumpy,High
+"Vacuum Pump, P/N: 228-63035",21,29,3241.97,Medium,Medium,2.22,1.65,Lumpy,Low
+Black Plunger Seal_P/N: Wat271066,83,15,12.6,Low,Medium,0.89,1.49,Erratic,Low
+Needle Assy; P/N: 228-41024-99,87,13,1769.32,Medium,High,2.93,1.36,Lumpy,Medium
+"Inline Filter, P/N: Wat088084",75,1,1530.86,Medium,Medium,1.34,0.48,Intermittent,Medium
+"Toothed Belt; DT1617, Pn: 10150",75,25,831.63,Medium,Medium,2.38,0.8,Lumpy,High
+Electrode Cable Plug F 1m_Pn: 62104020,88,7,2675.11,Medium,Low,2.96,0.96,Lumpy,High
+Electrode for KFT_P/N: 6.0338.100,24,9,2429.3,Medium,Medium,1.65,0.46,Intermittent,High
+Plunger Seal (P/N:-228-35146),3,24,3465.26,High,Low,1.12,1.06,Erratic,Medium
+"Gasket, P/N: 228-35097-95",22,1,1354.37,Low,High,1.32,0.87,Erratic,Medium
+W Lamp (P/A:228-34410-41),53,12,1228.19,Medium,High,1.14,1.6,Erratic,Medium
+Wi Lamp_Uv (P/N:062- 65005),2,8,849.77,Low,High,1.63,1.96,Lumpy,Medium
+Wi Lamp (062-65004-06),88,24,1101.63,Low,High,0.62,1.11,Erratic,Medium
+Halogen W Lamp 12v/20w Pn: 228-34410-91,30,11,2794.93,Medium,Low,2.35,0.65,Lumpy,Medium
+"Fixed Thickness Cell Nacl
+(0.5mm)",38,19,2025.14,High,Medium,1.51,0.4,Intermittent,Medium
+"Mo Package_Uv(P/N:206-
+25347-91)",2,17,333.81,Medium,High,2.47,1.95,Lumpy,High
+"Ffc Zz Cable, Hplc, Pn-
+228-55727-41",64,8,1277.04,High,Medium,1.66,1.84,Lumpy,High
+"Plunger Holder Assy (P/N: 
+228-35281-97)",60,3,1241.91,Low,Low,2.54,0.51,Lumpy,High
+Molecular Sieves (P/N:630-00964),21,3,3484.56,High,Low,1.52,1.39,Lumpy,High
+"Sample Loop 100uL,Part No.: 228-63132-45",33,1,3564.23,High,Low,0.9,0.45,Smooth,Medium
+Spring vial det Upper Part No. 228-69820-01,76,27,748.95,High,High,1.99,0.4,Intermittent,Low
+"Glass Insert With Wool
+(227-25007-01)",58,5,4988.73,Low,Medium,2.58,0.43,Intermittent,Medium
+"Seal, Part No.: 228-
+52711-93",22,10,1341.24,Low,Medium,1.55,0.59,Lumpy,Low
+Lpv Rotor(Pn_228-36923-01),89,7,4883.31,High,Medium,3.31,1.99,Lumpy,High
+"Silica Gel (Part No.200-
+53655)",49,26,2061.07,High,Low,0.62,1.39,Erratic,Medium
+Flowcell Rebuild Kit_2998_P/N:700003798,91,9,174.92,Medium,High,1.75,0.77,Lumpy,High
+"Pm Kit E2695, Waters, Pn-Wat270944",59,28,1731.91,High,Low,3.4,1.47,Lumpy,Medium
+Gpv-Primary HdTube(Wat270986),42,7,3175.41,Medium,Low,2.14,1.83,Lumpy,High
+Pm Kit E2695 (P/N:201000313),92,9,3406.72,High,Medium,1.77,1.92,Lumpy,Low
+Top ducer Tube(P/N:Wat270970),60,8,2659.36,Medium,Low,2.21,0.45,Intermittent,Low
+"Tubing, 1/16 In
+(O.D)X0.009(I.D. )X 10 F",80,12,2244.44,Low,Medium,2.23,0.79,Lumpy,Low
+Pump Low ducer Tube (P/N:Wat270971),15,2,2768.94,High,High,2.69,0.43,Intermittent,Medium
+Vest Left Inline Tube wat270974,62,1,2967.56,High,Medium,0.88,0.67,Erratic,Low
+Pump Top ducer To Vent (Wat270972),62,16,413.46,High,High,0.68,0.09,Smooth,Medium
+"Finger tight peek, Pn-186008714, Water Hplc",47,23,1854.58,High,Medium,2.24,1.29,Lumpy,Low
+Tubing Assembly (Wat270978),62,23,1218.38,Medium,Low,3.1,0.78,Lumpy,Low
+Cpv-Primary Hd Tube wat270986,51,24,4017.67,High,Low,2.19,0.46,Intermittent,Medium
+Check Valve Housing_P/N:700002332,55,5,2356.8,Low,High,1.22,0.53,Erratic,Medium
+"Ceramic Cvc, Pn :
+700002399",64,3,4917.28,Low,High,2.54,0.72,Lumpy,Low
+Plunger Seal Wash_P/N:Wat271018,3,12,2000.13,High,High,2.72,0.52,Lumpy,Medium
+"Filter Flag assembly-2998, Pn : 700003767",51,8,4084,Low,Medium,1.21,0.91,Erratic,Low
+"Syringe With Shrink Wrap Plunger, 100ml",7,22,3993.74,High,Medium,1.63,0.43,Intermittent,Medium
+"D2 Lamp, Hplc Waters;201000281",21,27,762.08,High,High,2.1,0.56,Lumpy,High
+Out Let Valve(P/N:G1312-60067),73,3,2545.91,Low,Low,1.99,0.82,Lumpy,High
+Passive Inlet Valver(G1312-60066),39,1,3482.11,High,Medium,1.67,1.21,Lumpy,High
+Pump Pm Kit P/N: G1310- 68741,18,3,4293.21,Low,Medium,1.39,0.54,Lumpy,High
+Solvent Filter(Ss)(P/N:01018-60025),4,5,1636.53,Medium,Medium,0.8,0.43,Smooth,High
+Als Pm Kit P/N: G7129-68740,89,15,1109,High,High,1.29,0.45,Smooth,Low
+Deuterium Lamp (G1314- 60101),60,14,3558.64,Medium,High,3.38,1.88,Lumpy,High
+Als Syringe_10 Ul_Pn-5181-1267,14,3,4049.41,Low,High,3.04,0.83,Lumpy,High
+Solvent Filter(Ss) (P/N:01018- 60025),9,1,1749.84,Medium,High,1.56,1.16,Lumpy,High
+Peek Tube(P/N:5042- 6462),90,5,489.92,Medium,High,3.37,1.84,Lumpy,High
+Ferrule (P/N:5063-6591),53,26,4703.21,Low,Low,2.53,0.42,Intermittent,Medium
+Frit Filter (P/N:01018- 22707),2,23,1993.88,Medium,Low,1.95,1.75,Lumpy,Low
+Pump Seal_Pn: 5063-6589,84,14,2593.58,Medium,High,1.98,1.1,Lumpy,High
+Ferrule (P/N:5063-6591),92,7,4190.17,Low,Medium,1.02,0.49,Smooth,High
+Inlet Septa For Gc,60,27,3381.69,Medium,High,0.78,0.82,Erratic,High
+Ferrule 0.4mm Id 0.25 Column,71,9,3678.73,Low,Low,2.31,1.56,Lumpy,Low
+Liner Splitless_P/N: 5190- 2293,44,15,1053.27,Medium,Low,2.16,0.96,Lumpy,Medium
+Liner_P/N: 5190-2295,8,15,2711.83,Low,Medium,1.14,1.97,Erratic,Low
+Peak Tubing Capillary_Pn:G1316-87321,47,26,3481.96,Low,Low,3.34,0.75,Lumpy,Medium
+Hplc Column Ferrule (Fitting Nut),35,10,1150.46,Medium,High,2.84,1.5,Lumpy,High
+Deuterium Lamp_Pn:2140-0820,78,28,883.03,Medium,Medium,0.84,0.79,Erratic,High
+"1/8"" Swagelok Column Nut P/N: 5180-4103",81,13,4911.02,Medium,High,3.29,1.66,Lumpy,Low
+"Fep_Tube  Connec_M6_
+40cm Pn: 6.1805.100",36,19,2588.01,High,High,3.42,1.14,Lumpy,Low
+Flat Stopcock/Pctfe/Ptfe_Pn: 6.1542.020,50,7,1311.54,High,Medium,3.49,0.4,Intermittent,Medium
+"Anti-Diffusion Valve_Pn:
+6.2726.090",4,17,4981.31,High,High,0.69,0.46,Smooth,Medium
+Vessel For Potentiometer (Plastic) 100ml,2,20,4827.44,Low,Low,2.71,0.45,Intermittent,Low
+"Bottle Neck Att/Gl45/Green_Pn:6.1602.
+105",6,29,2795.88,Medium,High,2.14,0.42,Intermittent,Medium
+"Fep_Tube  Connec_M6_
+25cm Pn: 6.1805.080",54,4,4414.36,Low,Medium,2.62,0.4,Intermittent,Low
+"Titration Tip/M6
+Thread_Pn: 6.1543.200",4,5,951.65,High,Medium,3.41,1.38,Lumpy,Medium
+Tube _Pn:6.1819.020,54,23,1401.57,Medium,Medium,2.56,1.07,Lumpy,Low
+"Magnetic Stirring Bar Cyl
+25mm X 6mm",93,7,3504.79,Low,High,3.01,1.5,Lumpy,Low
+"Molecular Sieve_  Pn:
+6.2811.000",63,13,4234.84,Medium,Medium,3.1,1.83,Lumpy,Low
+"Fep_Tube  Connec_M6_
+13cm Pn: 6.1805.010",18,15,4283.06,Low,Medium,3.02,1.17,Lumpy,Medium
+Pm Kit Eu20_6.5734.140,90,11,2028.5,Medium,High,1.78,1.45,Lumpy,Medium
+Ptfe Tubing / M8 / 0.5M_6.1805.200,44,29,4439.97,High,Low,1.17,1.51,Erratic,Medium
+Pvc Aspiration Tube,34,4,4256.13,High,High,1.69,0.76,Lumpy,Low
+Pm Kit Eu10_6.5734.130,74,13,4678.82,Medium,Medium,3.18,0.48,Intermittent,Medium
+Micro-Switch Plate Assy_3.8033030,62,7,3928.85,Low,Medium,1.19,0.32,Smooth,Medium
+Eu Pcb_37700081,14,27,3348.25,High,High,2.04,0.5,Lumpy,Low
+Pressure Spring (P/N:22918),95,19,2907.63,High,Low,1.2,0.55,Erratic,High
+Asse. Locking Mech. Dst(Erwek)P/N:22594,48,22,1867.69,High,Medium,2.24,0.41,Intermittent,Low
+Easycheck Main Board_22719,15,28,4701.27,Medium,Medium,3.09,1.76,Lumpy,Medium
+Glass Tubes 25 Ml For Frl,72,2,4868.58,Medium,Medium,3.14,1.51,Lumpy,Low
+Disk For Dt (Erweka),78,10,1426.77,Low,High,1.21,0.47,Smooth,High
+"Dt Basket, Type""B""",87,13,1533.77,Low,Medium,3.22,0.54,Lumpy,Low
+Main Pcb (Part No. : 23309),62,25,2433.21,Low,Low,2.28,0.4,Intermittent,Medium
+Pt100 Connectcable Int Wth Socket 23124,40,21,2247.64,Medium,Medium,1.55,1,Lumpy,High
+Pt100 Lemo Plug Ext. Temp.Senser 22621,85,6,4972.34,Medium,Medium,2.62,0.95,Lumpy,Medium
+100µL Syringe Dionex Hplc Pn: 6822.0002,80,28,887.87,Low,Low,1.95,1.66,Lumpy,High
+Viper (350 Mm) Dionex Hplc Pn: 6040.2375,82,28,100.2,Low,Medium,1.63,0.62,Lumpy,High
+Valve Cartridge Dion. Hplc Pn: 6041.2301,53,12,2474.53,Medium,High,2.62,1.63,Lumpy,Low
+Viper (250 Mm) Dionex Hplc Pn: 6040.2385,24,12,902.33,Low,High,1.25,1.94,Erratic,Low
+3 Port Valve Dionex Hplc Pn: 6820.0030,26,20,1838.68,High,High,1.49,0.18,Intermittent,Medium
+Needle_Part No. 6820.2432 (Dionex Hplc),89,11,3723.41,Medium,Low,1.8,1.58,Lumpy,Low
+"Titration Tip/M6
+Thread_Pn: 6.1543.200_X1",3,5,1018.45,Low,Low,3.33,0.51,Lumpy,Low
+Vest Left Inline Tube wat270974_X2,58,1,3089.9,High,High,3.1,0.81,Lumpy,High
+Als Pm Kit P/N: G7129-68740_X3,81,15,1172.66,High,Medium,2.41,1.14,Lumpy,High
+Plunger Seal (P/N:-228-35146)_X4,2,26,3163.37,Low,Low,2.9,1.48,Lumpy,High
+"Seal, Part No.: 228-
+52711-93_X5",25,11,1382.26,Low,High,2.53,1.53,Lumpy,High
+"Mo Package_Uv(P/N:206-
+25347-91)_X6",1,20,302.4,Medium,High,2.22,1.65,Lumpy,Low
+Motor_X7,55,25,1542,Low,Low,0.89,1.49,Erratic,Low
+"Finger tight peek, Pn-186008714, Water Hplc_X8",39,22,1728.95,Medium,Low,2.93,1.36,Lumpy,Medium
+"Plunger Holder Assy (P/N: 
+228-35281-97)_X9",69,2,1119.3,Medium,High,2.96,0.48,Intermittent,Medium
+"Fixed Thickness Cell Nacl
+(0.5mm)_X10",42,18,2083.97,Medium,High,2.38,0.8,Lumpy,High
+"Fep_Tube  Connec_M6_
+13cm Pn: 6.1805.010_X11",20,17,4133.48,Medium,High,2.96,0.96,Lumpy,High
+Micro-Switch Plate Assy_3.8033030_X12,72,6,3711.85,Medium,Medium,2.45,0.41,Intermittent,High
+Circuit Board_X13,15,32,1665.29,High,Low,1.12,1.06,Erratic,Medium
+Pt100 Connectcable Int Wth Socket 23124_X14,40,21,2326.51,Low,Low,1.32,0.87,Erratic,Medium
+Wi Lamp (062-65004-06)_X15,86,28,1065.95,Medium,Medium,1.14,1.6,Erratic,Medium
+Check Valve Housing_P/N:700002332_X16,60,4,2581.94,Low,High,1.63,1.96,Lumpy,Medium
+"Toothed Belt; DT1617, Pn: 10150_X17",66,21,775.84,Low,High,0.62,1.11,Erratic,Medium
+Pump Pm Kit P/N: G1310- 68741_X18,20,2,4691.85,Medium,Low,2.35,0.65,Lumpy,Medium
+Halogen W Lamp 12v/20w Pn: 228-34410-91_X19,34,9,2561.91,High,High,1.51,0.44,Intermittent,Medium
+Passive Inlet Valver(G1312-60066)_X20,34,1,3744.63,Medium,High,2.47,1.85,Lumpy,High
+Check Valve Housing_P/N:700002332_X21,60,5,2174.37,High,High,1.66,1.84,Lumpy,High
+Hplc Column Ferrule (Fitting Nut)_X22,29,9,1085.42,Low,High,2.54,0.51,Lumpy,High
+"Glass Insert With Wool
+(227-25007-01)_X23",67,5,5301.18,High,Medium,1.52,1.39,Lumpy,High
+D2 Lamp (P/A: 228-63621)_X24,72,12,4135.19,High,High,0.94,0.36,Smooth,Medium
+Check Valve Housing_P/N:700002332_X25,55,4,2525.34,High,Low,2.25,0.42,Intermittent,Low
+Pump Seal_Pn: 5063-6589_X26,97,11,2447.36,Low,Medium,2.58,0.43,Intermittent,Medium
+Easycheck Main Board_22719_X27,13,33,4942.43,Low,High,1.55,0.59,Lumpy,Low
+Pt100 Lemo Plug Ext. Temp.Senser 22621_X28,72,6,4749.67,High,Low,3.31,1.99,Lumpy,High
+Out Let Valve(P/N:G1312-60067)_X29,69,3,2363.47,High,Medium,0.62,1.39,Erratic,Medium
+Bearing_X30,110,23,600.55,Medium,Low,1.75,0.77,Lumpy,High
+Wi Lamp_Uv (P/N:062- 65005)_X31,1,7,909.39,High,High,3.4,1.47,Lumpy,Medium
+Main Pcb (Part No. : 23309)_X32,69,23,2485.52,Medium,High,2.14,1.83,Lumpy,High
+Pm Kit E2695 (P/N:201000313)_X33,80,7,3503.53,High,Low,1.77,1.92,Lumpy,Low
+Ferrule 0.4mm Id 0.25 Column_X34,61,9,3833.41,Medium,High,2.21,0.43,Intermittent,Low
+Vest Left Inline Tube wat270974_X35,66,1,3230.2,Low,Low,2.23,0.79,Lumpy,Low
+Micro-Switch Plate Assy_3.8033030_X36,63,6,4231.14,High,High,2.69,0.42,Intermittent,Medium
+"1/8"" Swagelok Column Nut P/N: 5180-4103_X37",95,15,5235.46,High,Medium,0.88,0.67,Erratic,Low
+Halogen W Lamp 12v/20w Pn: 228-34410-91_X38,32,11,2616.46,High,High,1.11,0.41,Smooth,Medium
+Pump Top ducer To Vent (Wat270972)_X39,50,14,394.12,High,Medium,2.24,1.29,Lumpy,Low
+100ÂµL Syringe Dionex Hplc Pn: 6822.0002_X40,70,28,850.84,Medium,High,3.1,0.78,Lumpy,Low
+"Magnetic Stirring Bar Cyl
+25mm X 6mm_X41",94,7,3343.48,High,High,2.19,0.46,Intermittent,Medium
+"Sample Loop 100uL,Part No.: 228-63132-45_X42",35,1,3238.23,Low,Low,0.98,0.53,Erratic,Medium
+"Mo Package_Uv(P/N:206-
+25347-91)_X43",1,15,349.97,Low,Medium,2.54,0.72,Lumpy,Low
+Glass Tubes 25 Ml For Frl_X44,73,1,5210.46,High,Low,2.72,0.52,Lumpy,Medium
+PM Kit (P/N: 221-82657-41)_X45,68,7,1275.65,Low,Medium,1.21,0.91,Erratic,Low
+"Titration Tip/M6
+Thread_Pn: 6.1543.200_X46",3,4,888.84,High,High,1.65,0.48,Intermittent,Medium
+Solvent Filter(Ss) (P/N:01018- 60025)_X47,9,1,1785.71,High,High,2.1,0.56,Lumpy,High
+100ÂµL Syringe Dionex Hplc Pn: 6822.0002_X48,82,24,911.77,Low,Low,1.99,0.82,Lumpy,High
+Plunger Seal (P/N:-228-35146)_X49,3,28,3471.96,High,Low,1.67,1.21,Lumpy,High
+Out Let Valve(P/N:G1312-60067)_X50,81,3,2649.52,Low,Low,1.39,0.54,Lumpy,High
+W Lamp (P/A:228-34410-41)_X51,42,14,1132.45,Medium,Medium,0.98,0.47,Smooth,High
+"Anti-Diffusion Valve_Pn:
+6.2726.090_X52",3,20,5172.92,High,Low,1.15,0.48,Smooth,Low
+"Molecular Sieve_  Pn:
+6.2811.000_X53",51,12,3856.67,Medium,Medium,3.38,1.88,Lumpy,High
+Peek Tube(P/N:5042- 6462)_X54,86,4,532.7,Low,High,3.04,0.83,Lumpy,High
+"Ffc Zz Cable, Hplc, Pn-
+228-55727-41_X55",63,8,1332.9,Medium,Medium,1.56,1.16,Lumpy,High
+"Bottle Neck Att/Gl45/Green_Pn:6.1602.
+105_X56",5,24,2762.57,Medium,Low,3.37,1.84,Lumpy,High
+Pump Seal_Pn: 5063-6589_X57,89,12,2639.74,Low,High,2.53,0.45,Intermittent,Medium
+"Inline Filter, P/N: Wat088084_X58",87,1,1481.46,Medium,Low,1.95,1.75,Lumpy,Low
+Electrode for KFT_P/N: 6.0338.100_X59,22,8,2353.13,Medium,High,1.98,1.1,Lumpy,High
+Pt100 Lemo Plug Ext. Temp.Senser 22621_X60,78,6,5135.32,Low,High,0.96,0.41,Smooth,High
+Ferrule 0.4mm Id 0.25 Column_X61,64,9,3636.86,Medium,Medium,0.78,0.82,Erratic,High
+"Anti-Diffusion Valve_Pn:
+6.2726.090_X62",3,19,5297.16,Low,Medium,2.31,1.56,Lumpy,Low
+Needle Assy; P/N: 228-41024-99_X63,93,15,1645.22,Medium,High,2.16,0.96,Lumpy,Medium
+Pm Kit Eu10_6.5734.130_X64,74,14,4943.11,Low,High,1.14,0.69,Erratic,Low
+Glass Tubes 25 Ml For Frl_X65,76,2,4459.65,Low,High,3.34,0.75,Lumpy,Medium
+Pvc Aspiration Tube_X66,34,3,4179.18,Medium,Medium,2.84,1.5,Lumpy,High
+"Titration Tip/M6
+Thread_Pn: 6.1543.200_X67",4,4,1015.05,Medium,High,0.84,0.79,Erratic,High
+Disk For Dt (Erweka)_X68,63,10,1484.71,Medium,Medium,3.29,1.66,Lumpy,Low
+Circuit Board_X69,13,27,1772.14,High,High,3.42,1.14,Lumpy,Low
+Spring vial det Upper Part No. 228-69820-01_X70,64,28,809.96,High,High,3.49,0.43,Intermittent,Medium
+Liner_P/N: 5190-2295_X71,9,16,2938.8,High,High,1.2,0.41,Smooth,Medium
+Viper (350 Mm) Dionex Hplc Pn: 6040.2375_X72,83,27,102.1,Low,High,2.71,0.43,Intermittent,Low
+"Bottle Neck Att/Gl45/Green_Pn:6.1602.
+105_X73",5,34,2733.81,Medium,High,2.14,0.48,Intermittent,Medium
+Easycheck Main Board_22719_X74,13,28,4504.15,Low,Low,2.62,0.43,Intermittent,Low
+Deuterium Lamp_Pn:2140-0820_X75,64,24,915.34,High,Medium,3.41,1.38,Lumpy,Medium
+Vest Left Inline Tube wat270974_X76,66,1,3091.26,Medium,High,2.56,1.07,Lumpy,Low
+Pump Top ducer To Vent (Wat270972)_X77,72,17,450.39,Low,Medium,3.01,1.5,Lumpy,Low
+Als Syringe_10 Ul_Pn-5181-1267_X78,13,2,4395.4,Medium,High,3.1,1.83,Lumpy,Low
+"1/8"" Swagelok Column Nut P/N: 5180-4103_X79",72,15,5385.38,Low,High,3.02,1.17,Lumpy,Medium
+"Ffc Zz Cable, Hplc, Pn-
+228-55727-41_X80",52,9,1294.35,Medium,Low,1.78,1.45,Lumpy,Medium
+Flowcell Rebuild Kit_2998_P/N:700003798_X81,102,10,174.85,High,Low,1.17,1.51,Erratic,Medium
+"Toothed Belt; DT1617, Pn: 10150_X82",64,29,790.79,High,High,1.69,0.76,Lumpy,Low
+"Bottle Neck Att/Gl45/Green_Pn:6.1602.
+105_X83",6,28,2895.53,Medium,High,3.18,0.48,Intermittent,Medium
+Black Plunger Seal_P/N: Wat271066_X84,98,16,13.19,Low,High,0.97,0.35,Smooth,Medium
+Check Valve Housing_P/N:700002332_X85,54,5,2151.67,High,Medium,2.04,0.5,Lumpy,Low
+Cpv-Primary Hd Tube wat270986_X86,50,27,4003.89,High,Low,1.31,0.55,Erratic,High
+Pm Kit Eu20_6.5734.140_X87,96,9,2075.94,High,Low,2.24,0.41,Intermittent,Low
+Spring vial det Upper Part No. 228-69820-01_X88,90,24,736.25,Medium,Low,3.09,1.76,Lumpy,Medium
+Frit Filter (P/N:01018- 22707)_X89,2,22,1957.88,Medium,Low,3.14,1.51,Lumpy,Low
+"Filter Flag assembly-2998, Pn : 700003767_X90",41,9,3839.09,Low,Medium,0.99,0.43,Smooth,High
+Molecular Sieves (P/N:630-00964)_X91,22,2,3635.53,Low,Medium,3.22,0.4,Lumpy,Low
+"Fep_Tube  Connec_M6_
+13cm Pn: 6.1805.010_X92",21,12,4038.64,Low,Medium,2.28,0.41,Intermittent,Medium
+Pm Kit Eu20_6.5734.140_X93,72,9,2198.78,Medium,Medium,1.55,1,Lumpy,High
+"Dt Basket, Type""B""_X94",94,12,1515.2,Medium,High,2.62,0.95,Lumpy,Medium
+Pm Kit Eu20_6.5734.140_X95,91,9,1866.1,Low,High,1.95,1.66,Lumpy,High
+Out Let Valve(P/N:G1312-60067)_X96,76,3,2528.62,Low,Low,1.63,0.62,Lumpy,High
+Pump Pm Kit P/N: G1310- 68741_X97,21,3,4455.46,Medium,Medium,2.62,1.63,Lumpy,Low
+Lpv Rotor(Pn_228-36923-01)_X98,84,7,5116.38,Low,Medium,1.25,1.94,Erratic,Low
+Eu Pcb_37700081_X99,15,24,3330.44,High,Medium,1.69,0.4,Intermittent,Medium
+"Seal, Part No.: 228-
+52711-93_X100",20,9,1220.37,Medium,Medium,1.8,1.58,Lumpy,Low
